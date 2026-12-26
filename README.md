@@ -23,13 +23,13 @@ Pick a seat in 44 real stadiums. The camera flies you down to it, and your ticke
 
 ## Account Intelligence
 
-<a href="https://github.com/sharunkanan/account-intel-platform">
+<a href="https://github.com/sharunkanan/account-intelligence">
   <img src="assets/account-intelligence.png" width="100%" alt="Dashboard with five fictional leads, scored from 88 down to 8 on fit.">
 </a>
 
 Upload a lead list. Claude researches every company and contact, then scores each one against your ideal customer profile and explains why. Built in Python and Streamlit on the Claude API. The sample view runs without an API key.
 
-[Code](https://github.com/sharunkanan/account-intel-platform)
+[Code](https://github.com/sharunkanan/account-intelligence)
 
 ## Company Brain
 
