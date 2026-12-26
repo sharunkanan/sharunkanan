@@ -2,7 +2,7 @@
   <img src="assets/hero.svg" width="100%" alt="Sharun Kanan. I sell deep tech. I also build the demo.">
 </a>
 
-I lead go-to-market at [Ctruh](https://www.ctruh.com/), where we sell AI and XR products to retail, real estate and automotive brands. I have spent ten years in sales and engaged 500+ brands across India, the Middle East and North America.
+I lead go-to-market at [Ctruh](https://www.ctruh.com/), where we sell AI and XR products to retail, real estate and automotive brands. I have worked in sales and GTM since 2016, and engaged 500+ brands across India, the Middle East and North America.
 
 This page holds the demos and sales tools I build. I decide the concept, the flow and what gets fixed. I use Claude to write the code.
 
@@ -54,7 +54,7 @@ Python, command line, MIT license.
 
 | Where | Role | Result |
 | :-- | :-- | :-- |
-| **Ctruh** | Director, GTM and Product Evangelist | Joined as founding GTM hire, with enterprise revenue at zero |
+| **Ctruh** | Director, GTM and Product Evangelist | Founding GTM hire. Part of the team that went from zero revenue to seven-figure USD ARR |
 | **Unacademy** | Category Lead, Influencer Management | Influencer ROI from 1.1x to 6x |
 | **upGrad** | Senior Admissions Consultant | $80K in a single quarter |
 
