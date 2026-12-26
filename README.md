@@ -1,15 +1,12 @@
 <a href="https://sharunkanan.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Sharun Kanan. I sell deep tech. I also build the demo.">
-  </picture>
+  <img src="assets/hero.svg" width="100%" alt="Sharun Kanan. I sell deep tech. I also build the demo.">
 </a>
 
 I lead go-to-market at [Ctruh](https://www.ctruh.com/), where we sell AI and XR products to retail, real estate and automotive brands. I have spent ten years in sales and engaged 500+ brands across India, the Middle East and North America.
 
 This page holds the demos and sales tools I build. I decide the concept, the flow and what gets fixed. I use Claude to write the code.
 
-**[Website](https://sharunkanan.com)** · **[CV](https://sharunkanan.com/Sharun-Kanan-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sharunkanan/)** · **[sharun@sharunkanan.com](mailto:sharun@sharunkanan.com)**
+<a href="https://sharunkanan.com"><img src="assets/btn-website.svg" height="40" alt="Website"></a> <a href="https://sharunkanan.com/Sharun-Kanan-CV.pdf"><img src="assets/btn-cv.svg" height="40" alt="CV"></a> <a href="https://www.linkedin.com/in/sharunkanan/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a> <a href="mailto:sharun@sharunkanan.com"><img src="assets/btn-email.svg" height="40" alt="Email sharun@sharunkanan.com"></a>
 
 ## Stadium Seat Picker
 
@@ -19,7 +16,7 @@ This page holds the demos and sales tools I build. I decide the concept, the flo
 
 Pick a seat in 44 real stadiums. The camera flies you down to it, and your ticket shows the view from there. Wembley alone draws 89,808 seats in real time, from a single HTML file built on three.js.
 
-**[Try it live](https://sharunkanan.github.io/stadium-seat-picker/)** · [Code](https://github.com/sharunkanan/stadium-seat-picker)
+<a href="https://sharunkanan.github.io/stadium-seat-picker/"><img src="assets/btn-live.svg" height="40" alt="Try it live"></a> <a href="https://github.com/sharunkanan/stadium-seat-picker"><img src="assets/btn-code.svg" height="40" alt="Code"></a>
 
 ## Account Intelligence
 
@@ -29,7 +26,7 @@ Pick a seat in 44 real stadiums. The camera flies you down to it, and your ticke
 
 Upload a lead list. Claude researches every company and contact, then scores each one against your ideal customer profile and explains why. Built in Python and Streamlit on the Claude API. The sample view runs without an API key.
 
-[Code](https://github.com/sharunkanan/account-intelligence)
+<a href="https://github.com/sharunkanan/account-intelligence"><img src="assets/btn-code.svg" height="40" alt="Code"></a>
 
 ## Company Brain
 
@@ -39,7 +36,7 @@ Upload a lead list. Claude researches every company and contact, then scores eac
 
 A company knowledge base that answers only from what a named person approved. Each role sees its own entries, and a question past an approved limit goes to a person. This is a front-end demo with a fictional company.
 
-**[Try it live](https://sharun-company-brain.vercel.app)** · [Code](https://github.com/sharunkanan/company-brain)
+<a href="https://sharun-company-brain.vercel.app"><img src="assets/btn-live.svg" height="40" alt="Try it live"></a> <a href="https://github.com/sharunkanan/company-brain"><img src="assets/btn-code.svg" height="40" alt="Code"></a>
 
 ## answershare
 
@@ -49,7 +46,9 @@ A company knowledge base that answers only from what a named person approved. Ea
 
 An open-source tool that asks AI assistants the questions your buyers ask, then scores how often they name and cite your brand against competitors. It also lists the questions where a competitor shows up and you don't. The demo runs without an API key.
 
-Python, command line, MIT license. [Code](https://github.com/sharunkanan/answershare)
+Python, command line, MIT license.
+
+<a href="https://github.com/sharunkanan/answershare"><img src="assets/btn-code.svg" height="40" alt="Code"></a>
 
 ## Track record
 
