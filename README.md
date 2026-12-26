@@ -13,23 +13,23 @@ This page holds the demos and sales tools I build. I decide the concept, the flo
 
 ## Stadium Seat Picker
 
-<a href="https://kanessharun-sudo.github.io/stadium-seat-picker/">
+<a href="https://sharunkanan.github.io/stadium-seat-picker/">
   <img src="assets/stadium-seat-picker.webp" width="100%" alt="The camera flies from above Wembley Stadium down to one seat, then a ticket appears with the view from it.">
 </a>
 
 Pick a seat in 44 real stadiums. The camera flies you down to it, and your ticket shows the view from there. Wembley alone draws 89,808 seats in real time, from a single HTML file built on three.js.
 
-**[Try it live](https://kanessharun-sudo.github.io/stadium-seat-picker/)** · [Code](https://github.com/kanessharun-sudo/stadium-seat-picker)
+**[Try it live](https://sharunkanan.github.io/stadium-seat-picker/)** · [Code](https://github.com/sharunkanan/stadium-seat-picker)
 
 ## Account Intelligence
 
-<a href="https://github.com/kanessharun-sudo/account-intel-platform">
+<a href="https://github.com/sharunkanan/account-intel-platform">
   <img src="assets/account-intelligence.png" width="100%" alt="Dashboard with five fictional leads, scored from 88 down to 8 on fit.">
 </a>
 
 Upload a lead list. Claude researches every company and contact, then scores each one against your ideal customer profile and explains why. Built in Python and Streamlit on the Claude API. The sample view runs without an API key.
 
-[Code](https://github.com/kanessharun-sudo/account-intel-platform)
+[Code](https://github.com/sharunkanan/account-intel-platform)
 
 ## Company Brain
 
@@ -39,17 +39,17 @@ Upload a lead list. Claude researches every company and contact, then scores eac
 
 A company knowledge base that answers only from what a named person approved. Each role sees its own entries, and a question past an approved limit goes to a person. This is a front-end demo with a fictional company.
 
-**[Try it live](https://sharun-company-brain.vercel.app)** · [Code](https://github.com/kanessharun-sudo/company-brain)
+**[Try it live](https://sharun-company-brain.vercel.app)** · [Code](https://github.com/sharunkanan/company-brain)
 
 ## answershare
 
-<a href="https://github.com/kanessharun-sudo/answershare">
+<a href="https://github.com/sharunkanan/answershare">
   <img src="assets/answershare.png" width="100%" alt="Visibility report for four fictional brands. Northwind Desk scores 41 out of 100. Fabrikam Support leads at 66.">
 </a>
 
 An open-source tool that asks AI assistants the questions your buyers ask, then scores how often they name and cite your brand against competitors. It also lists the questions where a competitor shows up and you don't. The demo runs without an API key.
 
-Python, command line, MIT license. [Code](https://github.com/kanessharun-sudo/answershare)
+Python, command line, MIT license. [Code](https://github.com/sharunkanan/answershare)
 
 ## Track record
 
