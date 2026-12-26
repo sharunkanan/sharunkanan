@@ -21,13 +21,23 @@ Pick a seat in 44 real stadiums. The camera flies you down to it, and your ticke
 
 **[Try it live](https://kanessharun-sudo.github.io/stadium-seat-picker/)** · [Code](https://github.com/kanessharun-sudo/stadium-seat-picker)
 
+## Company Brain
+
+<a href="company-brain">
+  <img src="assets/company-brain.png" width="100%" alt="Someone in Sales asks what discount they can offer and gets an approved answer. Two leadership entries stay blacked out.">
+</a>
+
+A company knowledge base that answers only from what a named person approved. Each role sees its own entries, and a question past an approved limit goes to a person. This is a front-end demo with a fictional company.
+
+[Code](company-brain)
+
 ## Account Intelligence
 
 <a href="https://github.com/kanessharun-sudo/account-intel-platform">
-  <img src="assets/account-intelligence.png" width="100%" alt="Name, website and designation go in. Claude researches each lead on the web, then scores relevance, urgency and time to close from 0 to 100.">
+  <img src="assets/account-intelligence.png" width="100%" alt="Dashboard with five fictional leads, scored from 88 down to 8 on fit.">
 </a>
 
-Upload a lead list. Claude researches every company and contact, then scores each one against your ideal customer profile and explains why. A working prototype in Python and Streamlit, on the Claude API.
+Upload a lead list. Claude researches every company and contact, then scores each one against your ideal customer profile and explains why. Built in Python and Streamlit on the Claude API. The sample view runs without an API key.
 
 [Code](https://github.com/kanessharun-sudo/account-intel-platform)
 
