@@ -54,7 +54,7 @@ Python, command line, MIT license.
 
 | Where | Role | Result |
 | :-- | :-- | :-- |
-| **Ctruh** | Director, GTM and Product Evangelist | Enterprise revenue up 400% from 2024 to 2025 |
+| **Ctruh** | Director, GTM and Product Evangelist | Joined as founding GTM hire, with enterprise revenue at zero |
 | **Unacademy** | Category Lead, Influencer Management | Influencer ROI from 1.1x to 6x |
 | **upGrad** | Senior Admissions Consultant | $80K in a single quarter |
 
