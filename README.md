@@ -23,13 +23,13 @@ Pick a seat in 44 real stadiums. The camera flies you down to it, and your ticke
 
 ## Company Brain
 
-<a href="company-brain">
+<a href="https://github.com/kanessharun-sudo/kanessharun-sudo/tree/main/company-brain">
   <img src="assets/company-brain.png" width="100%" alt="Someone in Sales asks what discount they can offer and gets an approved answer. Two leadership entries stay blacked out.">
 </a>
 
 A company knowledge base that answers only from what a named person approved. Each role sees its own entries, and a question past an approved limit goes to a person. This is a front-end demo with a fictional company.
 
-[Code](company-brain)
+[Code](https://github.com/kanessharun-sudo/kanessharun-sudo/tree/main/company-brain)
 
 ## Account Intelligence
 
