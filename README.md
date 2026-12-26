@@ -21,16 +21,6 @@ Pick a seat in 44 real stadiums. The camera flies you down to it, and your ticke
 
 **[Try it live](https://kanessharun-sudo.github.io/stadium-seat-picker/)** · [Code](https://github.com/kanessharun-sudo/stadium-seat-picker)
 
-## Company Brain
-
-<a href="https://github.com/kanessharun-sudo/kanessharun-sudo/tree/main/company-brain">
-  <img src="assets/company-brain.png" width="100%" alt="Someone in Sales asks what discount they can offer and gets an approved answer. Two leadership entries stay blacked out.">
-</a>
-
-A company knowledge base that answers only from what a named person approved. Each role sees its own entries, and a question past an approved limit goes to a person. This is a front-end demo with a fictional company.
-
-[Code](https://github.com/kanessharun-sudo/kanessharun-sudo/tree/main/company-brain)
-
 ## Account Intelligence
 
 <a href="https://github.com/kanessharun-sudo/account-intel-platform">
@@ -40,6 +30,26 @@ A company knowledge base that answers only from what a named person approved. Ea
 Upload a lead list. Claude researches every company and contact, then scores each one against your ideal customer profile and explains why. Built in Python and Streamlit on the Claude API. The sample view runs without an API key.
 
 [Code](https://github.com/kanessharun-sudo/account-intel-platform)
+
+## Company Brain
+
+<a href="https://sharun-company-brain.vercel.app">
+  <img src="assets/company-brain.png" width="100%" alt="Someone in Sales asks what discount they can offer and gets an approved answer. Two leadership entries stay blacked out.">
+</a>
+
+A company knowledge base that answers only from what a named person approved. Each role sees its own entries, and a question past an approved limit goes to a person. This is a front-end demo with a fictional company.
+
+**[Try it live](https://sharun-company-brain.vercel.app)** · [Code](https://github.com/kanessharun-sudo/company-brain)
+
+## answershare
+
+<a href="https://github.com/kanessharun-sudo/answershare">
+  <img src="assets/answershare.png" width="100%" alt="Visibility report for four fictional brands. Northwind Desk scores 41 out of 100. Fabrikam Support leads at 66.">
+</a>
+
+An open-source tool that asks AI assistants the questions your buyers ask, then scores how often they name and cite your brand against competitors. It also lists the questions where a competitor shows up and you don't. The demo runs without an API key.
+
+Python, command line, MIT license. [Code](https://github.com/kanessharun-sudo/answershare)
 
 ## Track record
 
